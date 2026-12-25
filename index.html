@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vania Velda - AI Engineer | Speech, Audio and Machine Translation</title>
-  <meta name="description" content="AI engineer in Seoul (F-2 visa) working on speech, audio and machine translation. Lead AI engineer at STRA for 3 years; models used in a 500K+ download app and live news subtitles. First-author papers accepted at WMT 2026 and NLPIR 2026.">
+  <meta name="description" content="AI engineer in Seoul, open to relocation, working on speech, audio and machine translation. Lead AI engineer at STRA for 3+ years; models used in a 500K+ download app and live news subtitles. First-author papers accepted at WMT 2026 and NLPIR 2026.">
   <meta name="keywords" content="AI Engineer, Machine Learning, ASR, TTS, Voice Cloning, Machine Translation, NMT, LLM, Source Separation, Speech AI, PyTorch, Seoul">
   <meta name="author" content="Vania Velda">
   <meta name="robots" content="index, follow">
@@ -89,7 +89,7 @@
     <p class="hero-eyebrow">AI Engineer &middot; Speech, Audio &amp; Machine Translation</p>
     <h1>Vania Velda</h1>
     <p class="hero-pitch">
-      I build speech and translation systems on open-source and open-weight models and run them in production. For the past 3 years I've been the
+      I build speech and translation systems on open-source and open-weight models and run them in production. For more than 3 years I've been the
       <strong>lead AI engineer</strong> at <a href="https://stra.ai">STRA</a>, a Seoul startup. My work runs in a
       <strong>K-pop app with 500K+ downloads</strong> and in a <strong>live subtitling system for a Korean news broadcaster</strong>.
     </p>
@@ -99,8 +99,8 @@
     </div>
     <ul class="hero-facts">
       <li><strong>Seoul, South Korea</strong></li>
-      <li>F-2 visa, no sponsorship needed in Korea</li>
-      <li>Open to remote</li>
+      <li>Open to relocation</li>
+      <li>Work authorization required outside South Korea</li>
     </ul>
   </div>
 </header>
@@ -112,7 +112,7 @@
     <div class="container">
       <div class="stats">
         <div class="stat">
-          <span class="stat-value">3 yrs</span>
+          <span class="stat-value">3+ yrs</span>
           <span class="stat-label">as lead AI engineer at a startup, from data to production</span>
         </div>
         <div class="stat">
@@ -120,8 +120,8 @@
           <span class="stat-label">app downloads for KpopPro, which was later acquired</span>
         </div>
         <div class="stat">
-          <span class="stat-value">16.5 &rarr; 30.8</span>
-          <span class="stat-label">BLEU on a Korean-to-English news test set</span>
+          <span class="stat-value">19.1 &rarr; 33.8</span>
+          <span class="stat-label">BLEU on 50,128 held-out Korean-to-English sentences, certified by an independent lab</span>
         </div>
         <div class="stat">
           <span class="stat-value">4 papers</span>
@@ -148,15 +148,15 @@
         <div class="feature-grid">
           <div>
             <h4>Problem</h4>
-            <p>Live Korean-to-English news subtitles needed BLEU 30 or higher, fast enough for live use. The starting model scored 16.5.</p>
+            <p>Live Korean-to-English news subtitles had to pass four contract KPIs, including translation quality and captions within 10 seconds.</p>
           </div>
           <div>
             <h4>What I built</h4>
-            <p>Compared 10+ translation models and LLMs, fine-tuned Gemma with LoRA and traditional translation models (M2M100, NLLB), and added an LLM correction step.</p>
+            <p>A real-time subtitle service with streaming speech recognition, fine-tuned translation that combines Gemma and M2M100, and an LLM correction step.</p>
           </div>
           <div class="feature-result">
             <h4>Result</h4>
-            <p><strong>BLEU 16.5 &rarr; 30.8</strong> on a news test set, above the target of 30, at about 27 ms per sentence on one GPU.</p>
+            <p><strong>BLEU 19.1 &rarr; 33.8</strong> on 50,128 held-out sentences, certified by an independent lab. All four contract KPIs passed, with a mean caption delay of 2.4 s against a 10 s limit.</p>
           </div>
         </div>
       </article>
@@ -180,7 +180,7 @@
           </div>
           <div class="feature-result">
             <h4>Result</h4>
-            <p><strong>94.9%</strong> alignment accuracy in Korean, against 95.2% in English. The app reached <strong>500K+ downloads</strong> and was acquired.</p>
+            <p><strong>15,000 songs</strong> synced and <strong>28,000 covers</strong> created. In the three months after launch, new users rose 42% and subscriptions grew 2.3x. The app reached 500K+ downloads and was later acquired.</p>
           </div>
         </div>
       </article>
@@ -188,7 +188,7 @@
       <article class="feature">
         <div class="feature-head">
           <div>
-            <span class="feature-label">B2B &middot; Major Korean mobile carrier</span>
+            <span class="feature-label">Production &middot; Broadcast captions</span>
             <h3>Audio source separation</h3>
           </div>
           <a href="demos/source-separation.html" class="btn btn-secondary btn-small">Listen to samples &rarr;</a>
@@ -200,11 +200,11 @@
           </div>
           <div>
             <h4>What I built</h4>
-            <p>Separation models for vocals vs. music and speech vs. noise, compared against off-the-shelf denoisers on real broadcast audio.</p>
+            <p>Source separation, Whisper transcription and speech/music detection, integrated into a FastAPI captioning service and compared against off-the-shelf denoisers on real broadcast audio.</p>
           </div>
           <div class="feature-result">
             <h4>Result</h4>
-            <p>Speech recognition accuracy rose from <strong>91% on the raw audio to 96%</strong> on the separated audio, which helped win a contract with a major Korean mobile carrier.</p>
+            <p>A captioning service for broadcast content, with caption timing checked across <strong>20 drama episodes</strong>.</p>
           </div>
         </div>
       </article>
@@ -220,7 +220,7 @@
         <div class="feature-grid">
           <div>
             <h4>Problem</h4>
-            <p>A Korean university needed 7 of its courses (100+ hours of lectures) in English. Speech recognition and translation get technical course terms wrong.</p>
+            <p>A Korean university needed 7 of its courses (about 90 hours of lectures) in English. Speech recognition and translation get technical course terms wrong.</p>
           </div>
           <div>
             <h4>What I built</h4>
@@ -228,7 +228,7 @@
           </div>
           <div class="feature-result">
             <h4>Result</h4>
-            <p><strong>7 courses, 100+ hours</strong> delivered in English, with a confidence score on every subtitle so human review goes only where needed.</p>
+            <p><strong>7 courses, about 90 hours</strong> delivered in English. Across 52 lectures, course-term accuracy rose from <strong>70.6% to 87.3%</strong> with a flat error rate.</p>
           </div>
         </div>
       </article>
@@ -239,14 +239,14 @@
         <a href="demos/dubbing.html" class="demo-card">
           <span class="card-label">Production</span>
           <h3>AI dubbing, 20+ languages supported</h3>
-          <p>Dubs videos in the original speaker's voice, with automatic voice matching and quality checks at every stage.</p>
+          <p>4,250+ customer jobs and about 700 video hours since March 2025. Lines overrunning the original speech fell from 74% to 16%.</p>
           <span class="card-cta">Read more &rarr;</span>
         </a>
 
         <a href="demos/sports-subtitle.html" class="demo-card">
           <span class="card-label">Production</span>
           <h3>Live soccer subtitles</h3>
-          <p>About 500 videos (400+ hours) subtitled for a sports media client. Professional editors kept over 90% of the AI's Korean translation.</p>
+          <p>About 520 videos (about 360 hours) subtitled for a sports media client. In an initial two-video review, editors kept 61&ndash;67% of the AI draft lines unchanged.</p>
           <span class="card-cta">Read more &rarr;</span>
         </a>
 
@@ -255,6 +255,26 @@
           <h3>Video captioning</h3>
           <p>Two training methods that make captions more specific using CLIP text-video similarity. Published in Image and Vision Computing.</p>
           <span class="card-cta">Read the research &rarr;</span>
+        </a>
+
+        <div class="demo-card">
+          <span class="card-label">Production</span>
+          <h3>Lip-sync for dubbed lectures</h3>
+          <p>Benchmarked open lip-sync models and delivered 5 lecture videos (about 100 minutes), preserving the original frame count.</p>
+        </div>
+
+        <a href="demos/dubbing.html" class="demo-card">
+          <span class="card-label">Internal tool</span>
+          <h3>TTS Studio</h3>
+          <p>Evaluated about 25 text-to-speech engines and kept 9. Built a studio where non-engineers compare voices and script fidelity.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </a>
+
+        <a href="demos/translation.html" class="demo-card">
+          <span class="card-label">Research &middot; not deployed</span>
+          <h3>Medical terminology control</h3>
+          <p>Glossary-constrained NLLB training raised medical term accuracy from 43.9% to 80.3% across 132 term occurrences.</p>
+          <span class="card-cta">Read more &rarr;</span>
         </a>
 
       </div>
@@ -273,14 +293,13 @@
         </div>
         <ul>
           <li>Lead AI engineer; I own the company's AI models from data to production.</li>
-          <li>Built the AI behind KpopPro's lyrics sync and AI covers. The app reached 500K+ downloads, placed 3rd in the Google for Startups Changgoo Program and was later acquired.</li>
-          <li>Extended lyrics alignment from English to Korean: 94.9% accuracy in Korean vs 95.2% in English.</li>
-          <li>Built Korean-to-English translation for a Korean news broadcaster's live subtitles, raising BLEU on a news test set from 16.5 to 30.8.</li>
-          <li>Subtitled and dubbed 7 courses for a Korean university (100+ hours) into English, in each lecturer's own voice.</li>
-          <li>Built a dubbing platform supporting 20+ languages, with automatic voice matching and quality checks.</li>
-          <li>Built AI soccer subtitles for a sports media client: about 500 videos (400+ hours), with professional editors keeping over 90% of the AI translation.</li>
-          <li>Built source separation that raised speech recognition accuracy on noisy audio from 91% (raw) to 96%, helping win a contract with a major Korean mobile carrier.</li>
-          <li>On a medical interpreting test set, glossary-constrained training raised medical term accuracy from 43.9% to 80.3%.</li>
+          <li>Built a dubbing platform for 20+ languages, used for government-funded drama localization and broadcast projects. Lines overrunning the original speech fell from 74% to 16% and overlaps from 17% to 9%. Since March 2025 it has delivered 4,250+ customer jobs and about 700 video hours.</li>
+          <li>Built a real-time Korean-to-English subtitle service for a Korean news broadcaster. Combining Gemma and M2M100 raised BLEU from 19.1 to 33.8 on 50,128 held-out sentences, certified by an independent lab. All four contract KPIs passed, with a mean caption delay of 2.4 s against a 10 s limit.</li>
+          <li>Built soccer subtitle pipelines for a sports media client: about 520 videos (about 360 hours). In an initial two-video review, editors kept 61&ndash;67% of the AI draft lines unchanged.</li>
+          <li>Built the AI behind KpopPro's lyrics sync and AI covers: 15,000 songs synced and 28,000 covers created. In the three months after launch, new users rose 42% and subscriptions grew 2.3x. The app reached 500K+ downloads, placed 3rd in the Google for Startups Changgoo Program and was later acquired.</li>
+          <li>Subtitled and dubbed 7 courses for a Korean university (about 90 hours) into English. Slide-based course glossaries raised term accuracy from 70.6% to 87.3% across 52 lectures.</li>
+          <li>Integrated source separation, Whisper transcription and speech/music detection into a captioning service, with caption timing checked across 20 drama episodes.</li>
+          <li>In research that was not deployed, glossary-constrained NLLB training raised medical term accuracy from 43.9% to 80.3% across 132 term occurrences.</li>
         </ul>
       </article>
 
@@ -298,11 +317,11 @@
 
       <article class="experience-item">
         <div class="experience-header">
-          <h3>Software Developer, freelance and contract roles, Indonesia</h3>
-          <span class="date">2019 &ndash; 2021</span>
+          <h3>Freelance LMS Developer, Moodle projects</h3>
+          <span class="date">2021 &ndash; 2022, 2026</span>
         </div>
         <ul>
-          <li>Built LMS integrations, a COVID-19 tracing website, and Android and web apps (PHP, MySQL, Kotlin, React, Spring Boot).</li>
+          <li>Customize Moodle LMS for universities, integrate attendance, courses and grades with university systems, and build grading plugins and learning portals.</li>
         </ul>
       </article>
     </div>
@@ -343,8 +362,8 @@
         <div class="skill-group">
           <h3>Speech and audio</h3>
           <div class="skills-grid">
-            <span class="skill-tag">ASR (Whisper)</span>
-            <span class="skill-tag">TTS</span>
+            <span class="skill-tag">ASR (Whisper, Qwen3-ASR)</span>
+            <span class="skill-tag">TTS (Qwen3-TTS)</span>
             <span class="skill-tag">Voice Cloning</span>
             <span class="skill-tag">Singing Voice Conversion</span>
             <span class="skill-tag">Forced Alignment</span>
@@ -358,6 +377,8 @@
             <span class="skill-tag">LLM Post-Editing (Gemma)</span>
             <span class="skill-tag">Terminology Control</span>
             <span class="skill-tag">RAG</span>
+            <span class="skill-tag">Structured Outputs</span>
+            <span class="skill-tag">Automated Quality Checks</span>
           </div>
         </div>
         <div class="skill-group">
@@ -377,6 +398,7 @@
             <span class="skill-tag">English (fluent)</span>
             <span class="skill-tag">Indonesian (native)</span>
             <span class="skill-tag">Chinese (intermediate)</span>
+            <span class="skill-tag">Korean (basic)</span>
           </div>
         </div>
         <div class="skill-group">
@@ -385,7 +407,9 @@
             <span class="skill-tag">Python</span>
             <span class="skill-tag">PyTorch</span>
             <span class="skill-tag">Hugging Face</span>
+            <span class="skill-tag">vLLM</span>
             <span class="skill-tag">CTranslate2</span>
+            <span class="skill-tag">FAISS</span>
             <span class="skill-tag">FastAPI</span>
             <span class="skill-tag">Docker</span>
             <span class="skill-tag">Redis</span>
@@ -406,16 +430,16 @@
         <div class="education-item">
           <h3>M.S., Sejong University</h3>
           <div class="date">2021 &ndash; 2023 &middot; Seoul</div>
-          <p>Intelligent Mechatronics Engineering (double major)<br>
-          Thesis: Methods of Improving Distinctiveness in Video Captioning</p>
+          <p>Intelligent Mechatronics Engineering<br>
+          Thesis: Methods of Improving Distinctiveness in Video Captioning<br>
+          Teaching assistant for machine learning and artificial intelligence courses</p>
         </div>
         <div class="education-item">
           <h3>B.S., Institut Teknologi Bandung</h3>
           <div class="date">2017 &ndash; 2021 &middot; Indonesia</div>
           <p>Informatics (Computer Science)<br>
           Thesis: Touchless Fingerprint Recognition<br>
-          Awarded the JDF Scholarship for academic excellence (up to 3 recipients per year)<br>
-          Ganesha Perkasa Award for achievement in sports</p>
+          Awarded the JDF Scholarship for academic excellence (up to 3 recipients per year)</p>
         </div>
       </div>
     </div>

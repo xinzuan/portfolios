@@ -1,90 +1,122 @@
 # VANIA VELDA
 
-vaniavelda88@gmail.com | Seoul, South Korea | F-2 Visa
+vaniavelda88@gmail.com | xinzuan.github.io/portfolios | Seoul, South Korea | Open to relocation | Work authorization outside South Korea required
 
----
-
-## PROFESSIONAL SUMMARY
-
-AI Engineer with 3.5+ years of experience independently designing and shipping production-grade speech and multimodal AI systems. As lead AI/ML engineer at STRA, built every core AI feature for a 500K+ download app (KpopPro) that was subsequently acquired, and delivered an end-to-end dubbing platform serving 20+ languages. Bridges research and production — two peer-reviewed publications and a patent, with hands-on deployment via FastAPI, Docker, and Redis.
-
----
-
-## TECHNICAL SKILLS
-
-**AI/ML:** Deep Learning, Transformers, Multimodal AI, ASR, TTS, Singing Voice Conversion, Voice Cloning, Audio Processing, Speech Enhancement, Source Separation, Video Captioning, Prompt Engineering, LLM-based Translation, Text-to-Audio Alignment
-
-**Frameworks:** PyTorch, TensorFlow, Hugging Face, NumPy, Pandas, Scikit-learn
-
-**Programming:** Python, PHP
-
-**Backend & Infrastructure:** FastAPI, Redis, Docker, Linux, Git, Async
+NLP and speech ML engineer with 3+ years as STRA's only AI engineer at a Samsung spin-off.
 
 ---
 
 ## EXPERIENCE
 
-### AI Engineer – STRA (Seoul, South Korea)
+### AI Engineer – STRA
 
-*August 2023 – Present*
+*Aug 2023 – Present*
 
-- Lead AI Engineer owning the full ML lifecycle — research, training, optimization, and deployment — across all product lines, coordinating directly with product and business teams to align model capabilities with product goals.
-- Shipped LyricSync (ASR + VAD + text-to-audio alignment) and AI Cover (singing voice conversion with user fine-tuning) for KpopPro (500K+ downloads). App placed 3rd in the Changgu Startup Program (Top 100 ventures) and was subsequently acquired.
-- Built and launched an end-to-end AI dubbing platform (stra.ai) supporting 20+ languages, integrating ASR, LLM-based translation, automatic translation QC, TTS, and voice cloning. Iterated on model quality with client feedback to meet production standards.
-- Developed sports-specialized subtitle pipeline through 10+ iterations with stakeholder feedback — crowd/speech source separation, timestamp refinement, player name glossary grounding, transcription QC, configurable translation style, and multi-stage translation QC with name consistency enforcement.
-- Improved audio source separation accuracy from 91% to 96% by diagnosing failure modes in noisy broadcast audio, directly contributing to a commercial telecom contract.
-- Applied LLM engineering (prompt optimization, terminology grounding, glossary control) to improve terminology consistency and translation accuracy across the full ASR-to-translation pipeline.
+Lead AI engineer responsible for the company's models, from data preparation and training to evaluation, deployment and ongoing quality checks.
 
-### Graduate Researcher – Sejong University (Seoul, South Korea)
+- Built STRA's dubbing platform for 20+ languages for government-funded drama localization and broadcast projects. Designed LLM prompts for editable glossaries, translation styles and subtitle alignment. Reduced lines overrunning original speech from 74% to 16% and overlaps from 17% to 9%. Since Mar 2025, delivered 4,250+ customer jobs and about 700 video hours.
+- Built a real-time Korean-to-English subtitle service with streaming speech recognition, fine-tuned translation and LLM correction. Combined Gemma and M2M100 to improve BLEU from 19.1 to 33.8 on 50,128 held-out sentences. Passed all four contract KPIs. An independent lab certified BLEU. Mean caption delay was 2.4 s against a 10 s limit.
+- Fine-tuned Gemma with LoRA and evaluated it on news translation tasks.
+- Built subtitle pipelines for about 520 football videos (~360 hours), handling crowd noise, uncertain segments and player-name glossaries. In an initial two-video review, editors kept 61–67% of AI draft lines unchanged.
+- Developed LyricSync and AI Cover for KpopPro (500K+ Google Play downloads), which was later acquired. Synced 15,000 songs and created 28,000 covers. In the three months after launch, new users rose 42% and subscriptions grew 2.3x. Placed 3rd in Google Play Changgoo's 2024 Top 10.
+- Tech stack: Python, PyTorch, Gemma, M2M100, FastAPI, Redis
 
-*September 2021 – August 2023*
+### Freelance LMS Developer – Moodle projects
 
-- Filed Korean patent application for novel video captioning methodology.
-- Published first-author paper in Image and Vision Computing (Transformer + CLIP based multimodal learning).
-- Co-authored publication on Graph Neural Networks for video captioning.
-- Mentored students in Machine Learning and Artificial Intelligence courses.
+*2021 – 2022, 2026*
 
-### Outsource Programmer (Remote)
+- Customize Moodle LMS for universities, integrate attendance, courses and grades with university systems, and build grading plugins and learning portals.
 
-*2019 – Present*
+### Graduate Researcher – VLI, Sejong University
 
-- Developed and customized Moodle Learning Management Systems (LMS) for government agencies.
+*Sep 2021 – Aug 2023*
 
-### Freelance Senior Developer – PT Berkah Mandiri Belajar (Remote)
+- Developed CLIP-based retrieval rewards and triplet-loss training for more distinctive video captions, reaching CIDEr 124.47 on MSVD and 61.48 on MSR-VTT.
+- Contributed to a Korean patent application and researched graph neural networks for video captioning.
 
-*December 2020 – August 2021*
+---
 
-- Integrated Moodle LMS with university databases.
-- Customized LMS features and improved system reliability.
+## SELECTED PROJECTS
 
-### Frontend Engineer Intern – IAIF ITB (Remote)
+### Lecture subtitling and dubbing
 
-*May 2020 – September 2020*
+*Aug 2026 – Present*
 
-- Developed COVID-19 tracing platform features including patient tracking and reporting.
+- Built slide-OCR course glossaries to guide ASR and subtitle translation. Across 52 lectures, term accuracy rose from 70.6% to 87.3% with a flat error rate. The client college changed 3 of 585 terms.
+- Delivered 7 courses (~90 hours) with Qwen3-TTS. All 3,411 dubbed lines passed checks. Voice generation improved from 0.24 to 0.113 s per line on one 24 GB GPU.
+- Tech stack: PaddleOCR-VL, Gemma, faster-whisper, Qwen3-ASR, Qwen3-TTS, vLLM-Omni
+
+### Medical terminology control
+
+*Jun – Sep 2026*
+
+- Research only, not deployed. NLLB improved term accuracy from 43.9% to 80.3% across 132 term occurrences.
+- Tech stack: NLLB, PyTorch
+
+### Lip-sync evaluation and delivery
+
+*Sep 2026 – Present*
+
+- Benchmarked open lip-sync models and delivered 5 lecture videos (~100 minutes), preserving the original frame count.
+- Tech stack: LatentSync, SyncNet, ArcFace, GFPGAN, Python
+
+### Audio source separation for broadcast captions
+
+*2025*
+
+- Integrated source separation, Whisper transcription and speech/music detection into a FastAPI captioning service. Checked caption timing across 20 drama episodes.
+- Tech stack: Whisper, stable-ts, FastAPI, Python
+
+### TTS Studio and speech generation evaluation
+
+*2024 – 2026*
+
+- Evaluated about 25 TTS engines and kept 9. Built a Gradio studio for non-engineers to compare voices and script fidelity.
+- Tech stack: Gradio, Qwen3-TTS, Chatterbox, IndexTTS2
+
+---
+
+## SELECTED PUBLICATIONS
+
+- **STRA-MT: Deterministic Terminology Control for Document-Level Machine Translation**. Vania Velda, Yigyu Hwang, Yongho Kim. *WMT 2026 Shared Task (accepted, poster)*
+- **What Transfers and What Counts: Terminology Inflection in Multilingual NMT**. Vania Velda, Yongho Kim. *NLPIR 2026 (accepted, oral)*
+- **Improving Distinctiveness in Video Captioning with Text-Video Similarity**. Vania Velda, Steve Andreas Immanuel, Willy Fitra Hendria, Cheol Jeong. *Image and Vision Computing, 2023*
+- **Action Knowledge for Video Captioning with Graph Neural Networks**. Vania Velda (co-author). *Journal of King Saud University – Computer and Information Sciences, 2023*
 
 ---
 
 ## EDUCATION
 
-### Master of Science – Sejong University
+### M.S. Intelligent Mechatronics Engineering – Sejong University
 
 *2021 – 2023*
 
-- Double Major: Intelligent Mechatronics Engineering & Intelligent Drone Convergence
 - Thesis: Methods of Improving Distinctiveness in Video Captioning
+- Teaching assistant for machine learning and artificial intelligence courses
 
-### Bachelor of Science – Institut Teknologi Bandung
+### B.S. Informatics (Computer Science) – Institut Teknologi Bandung
 
 *2017 – 2021*
 
-- JDF Scholarship Recipient (Top 3 students annually)
-- Ganesha Perkasa Award – Outstanding Achievement in Sports
 - Thesis: Touchless Fingerprint Recognition
+- JDF Scholarship for academic excellence, awarded to up to 3 recipients per year
 
 ---
 
-## PUBLICATIONS
+## AWARDS
 
-- **Improving Distinctiveness in Video Captioning with Text-Video Similarity**, *Image and Vision Computing*, 2023
-- **Action Knowledge for Video Captioning with Graph Neural Networks**, *Journal of King Saud University – Computer and Information Sciences*, 2023
+- **3rd place** in the Google for Startups Changgoo Program (with STRA)
+
+---
+
+## SKILLS
+
+**Programming:** Python, Java and Kotlin from earlier software projects
+
+**Technologies:** PyTorch, Hugging Face, vLLM, CTranslate2 INT8, FastAPI, Docker, Redis, FAISS, Git, Claude Code
+
+**Speech and NLP:** ASR, TTS, voice cloning, source separation, forced alignment, NMT fine-tuning
+
+**LLMs:** RAG, prompt engineering, structured outputs, terminology control, post-editing, automated quality checks
+
+**Languages:** Indonesian (native), English (fluent), Chinese (intermediate), Korean (basic understanding)
