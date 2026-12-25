@@ -12,13 +12,13 @@ NLP and speech ML engineer with 3+ years as STRA's only AI engineer at a Samsung
 
 *Aug 2023 – Present*
 
-Lead AI engineer responsible for the company's models, from data preparation and training to evaluation, deployment and ongoing quality checks.
+The company's only AI engineer, responsible for its models, from data preparation and training to evaluation, deployment and ongoing quality checks.
 
 - Built STRA's dubbing platform for 20+ languages for government-funded drama localization and broadcast projects. Designed LLM prompts for editable glossaries, translation styles and subtitle alignment. Reduced lines overrunning original speech from 74% to 16% and overlaps from 17% to 9%. Since Mar 2025, delivered 4,250+ customer jobs and about 700 video hours.
-- Built a real-time Korean-to-English subtitle service with streaming speech recognition, fine-tuned translation and LLM correction. Combined Gemma and M2M100 to improve BLEU from 19.1 to 33.8 on 50,128 held-out sentences. Passed all four contract KPIs. An independent lab certified BLEU. Mean caption delay was 2.4 s against a 10 s limit.
+- Built a real-time Korean-to-English subtitle proof of concept with streaming speech recognition and fine-tuned translation, tested on replayed broadcasts. Fine-tuned M2M100 improved BLEU from 19.1 to 33.8 on 50,128 held-out sentences. Passed all four contract KPIs. An independent lab certified BLEU. Mean caption delay was 2.4 s against a 10 s limit.
 - Fine-tuned Gemma with LoRA and evaluated it on news translation tasks.
 - Built subtitle pipelines for about 520 football videos (~360 hours), handling crowd noise, uncertain segments and player-name glossaries. In an initial two-video review, editors kept 61–67% of AI draft lines unchanged.
-- Developed LyricSync and AI Cover for KpopPro (500K+ Google Play downloads), which was later acquired. Synced 15,000 songs and created 28,000 covers. In the three months after launch, new users rose 42% and subscriptions grew 2.3x. Placed 3rd in Google Play Changgoo's 2024 Top 10.
+- Developed LyricSync and AI Cover for KpopPro (500K+ Google Play downloads). Synced 15,000 songs and created 28,000 covers. In the three months after launch, new users rose 42% and subscriptions grew 2.3x. Placed 3rd in Google Play's Changgoo program Top 10 (2024).
 - Tech stack: Python, PyTorch, Gemma, M2M100, FastAPI, Redis
 
 ### Freelance LMS Developer – Moodle projects
@@ -43,7 +43,7 @@ Lead AI engineer responsible for the company's models, from data preparation and
 *Aug 2026 – Present*
 
 - Built slide-OCR course glossaries to guide ASR and subtitle translation. Across 52 lectures, term accuracy rose from 70.6% to 87.3% with a flat error rate. The client college changed 3 of 585 terms.
-- Delivered 7 courses (~90 hours) with Qwen3-TTS. All 3,411 dubbed lines passed checks. Voice generation improved from 0.24 to 0.113 s per line on one 24 GB GPU.
+- Subtitled 7 courses and dubbed 5 of them (~90 hours) with Qwen3-TTS. All 3,411 dubbed lines passed checks. Voice generation became about 2x faster (real-time factor 0.24 to 0.113) on one 24 GB GPU.
 - Tech stack: PaddleOCR-VL, Gemma, faster-whisper, Qwen3-ASR, Qwen3-TTS, vLLM-Omni
 
 ### Medical terminology control
@@ -105,7 +105,7 @@ Lead AI engineer responsible for the company's models, from data preparation and
 
 ## AWARDS
 
-- **3rd place** in the Google for Startups Changgoo Program (with STRA)
+- **3rd place** in Google Play's Changgoo program Top 10, 2024 (with STRA)
 
 ---
 

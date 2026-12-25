@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Live Broadcast Translation - Vania Velda</title>
-  <meta name="description" content="Korean-to-English translation for live news subtitles: BLEU 19.1 to 33.8, plus medical terminology accuracy from 43.9% to 80.3%.">
+  <title>Real-Time News Translation - Vania Velda</title>
+  <meta name="description" content="Korean-to-English translation for real-time news subtitles: BLEU 19.1 to 33.8, plus medical terminology accuracy from 43.9% to 80.3%.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://xinzuan.github.io/portfolios/demos/translation.html">
-  <meta property="og:title" content="Live Broadcast Translation - Vania Velda">
-  <meta property="og:description" content="Korean-to-English translation for live news subtitles, from BLEU 19.1 to 33.8.">
+  <meta property="og:title" content="Real-Time News Translation - Vania Velda">
+  <meta property="og:description" content="Korean-to-English translation for real-time news subtitles, from BLEU 19.1 to 33.8.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -28,8 +28,8 @@
 <div class="container">
   <div class="page-header">
     <a href="../index.html#work" class="back-link">&larr; Back to all projects</a>
-    <h1>Live Broadcast Translation</h1>
-    <p>A Korean news broadcaster needed live Korean-to-English subtitles. I built a real-time subtitle service with streaming speech recognition, fine-tuned translation and LLM correction. It had to pass four contract KPIs, including captions within 10 seconds.</p>
+    <h1>Real-Time News Translation</h1>
+    <p>A Korean news broadcaster wanted real-time Korean-to-English subtitles. I built a proof of concept with streaming speech recognition and fine-tuned translation, tested on replayed broadcasts. It had to pass four contract KPIs, including captions within 10 seconds.</p>
   </div>
 
   <section class="demo-section">
@@ -37,7 +37,7 @@
     <ul class="case-list">
       <li>Compared more than 10 translation models and LLMs.</li>
       <li>Fine-tuned Gemma with LoRA, and fine-tuned traditional translation models (M2M100, NLLB).</li>
-      <li>Combined Gemma and M2M100 in the final system, with an LLM correction step after translation.</li>
+      <li>The reported score comes from the fine-tuned M2M100 model on its own.</li>
     </ul>
   </section>
 
@@ -53,13 +53,13 @@
       </thead>
       <tbody>
         <tr class="ours">
-          <td>Korean-to-English translation, BLEU on 50,128 held-out sentences</td>
+          <td>Fine-tuned M2M100, Korean-to-English BLEU on 50,128 held-out sentences</td>
           <td>19.1</td>
           <td class="best">33.8</td>
         </tr>
       </tbody>
     </table>
-    <p class="case-text">The service passed all four contract KPIs. An independent lab certified the BLEU score, and the mean caption delay was 2.4 s against a 10 s limit.</p>
+    <p class="case-text">The proof of concept passed all four contract KPIs. An independent lab certified the BLEU score, and the mean caption delay was 2.4 s against a 10 s limit.</p>
     <p class="case-text">Separately, in research that was not deployed, training NLLB to follow a glossary raised medical term accuracy from 43.9% to 80.3% across 132 term occurrences.</p>
   </section>
 
